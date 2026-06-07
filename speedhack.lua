@@ -106,7 +106,6 @@ function main()
                     if newSpeed:magnitude() <= settings.speedhack.limit then
                         veh.vMoveSpeed = newSpeed
                     end
-                veh = veh.pTrailer
                 end
             end
         end
